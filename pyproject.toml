@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchquadrant"
+version = "0.1.0a1"
+authors = [
+    {name = "Sandeep Bandakinddi"}
+]
+description = "Compare four JUnit reports to review AI-assisted bug fixes"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["testing", "ai", "junit", "regression", "code-review"]
+
+[project.scripts]
+patchquadrant = "patchquadrant:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/sandeepbandk/patchquadrant"
+Issues = "https://github.com/sandeepbandk/patchquadrant/issues"
